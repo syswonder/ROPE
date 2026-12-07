@@ -1,0 +1,22 @@
+# Reproduction environment: Python 3.9.25 on Ubuntu 22.04.5 LTS.
+# PyTorch is resolved from the official CUDA 12.8 wheel index.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# ROPE retrieval, generation, and evaluation
+httpx==0.25.2
+numpy==1.26.4
+openai==2.44.0
+scipy==1.10.1
+sentence-transformers==5.1.2
+spacy==3.7.5
+spacy-curated-transformers==0.2.2
+tiktoken==0.13.0
+torch==2.8.0+cu128
+tqdm==4.68.3
+transformers==4.51.0
+
+# Test suite
+pytest==8.4.2
+
+# spaCy pipeline used for sentence splitting and named-entity recognition
+en-core-web-trf @ https://github.com/explosion/spacy-models/releases/download/en_core_web_trf-3.7.3/en_core_web_trf-3.7.3-py3-none-any.whl#sha256=f72abb34bdf174876bd4267b29b2501677e605e0a251fdc56c163003182ed68b
